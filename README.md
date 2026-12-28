@@ -13,6 +13,6 @@ tags.
   </p>
   <p>
     Type the a text 
-  </p>p>
+  </p>
 </BODY>
 </HTML>
