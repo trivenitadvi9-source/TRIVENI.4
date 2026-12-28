@@ -11,5 +11,9 @@ elements are the building blocks of HTML
 pages.<br> HTML elements are represented by
 tags.
 </P>
+  <P>
+    Creat new text 
+  </P>
+  </P>
 </BODY>
 </HTML>
