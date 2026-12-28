@@ -10,10 +10,9 @@ structure of Web pages using markup.<br>HTML
 elements are the building blocks of HTML
 pages.<br> HTML elements are represented by
 tags.
-</P>
-  <P>
-    Creat new text 
-  </P>
-  </P>
+  </p>
+  <p>
+    Type the a text 
+  </p>p>
 </BODY>
 </HTML>
